@@ -1,0 +1,9 @@
+tensorflow==2.16.1
+keras==3.0.0
+opencv-python
+mediapipe==0.10.20
+numpy
+pandas
+matplotlib
+scikit-learn
+

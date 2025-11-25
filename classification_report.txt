@@ -1,0 +1,17 @@
+Confusion matrix:
+[[1 0 0]
+ [0 0 0]
+ [0 0 0]]
+
+Accuracy: 1.0000
+
+Classification report:
+              precision    recall  f1-score   support
+
+   good_work       1.00      1.00      1.00         1
+       peace       0.00      0.00      0.00         0
+       heart       0.00      0.00      0.00         0
+
+    accuracy                           1.00         1
+   macro avg       0.33      0.33      0.33         1
+weighted avg       1.00      1.00      1.00         1
